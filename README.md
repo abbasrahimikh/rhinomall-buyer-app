@@ -1,2 +1,3 @@
-# rhinomall-buyer-app
-RhinoMall Product Investment &amp; Sourcing Hub (Public Buyer App v3.80.1)
+# RhinoMall Sourcing & Investment Hub
+
+Public buyer web app (v3.80.1).
